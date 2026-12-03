@@ -25,8 +25,7 @@
   <a href="https://github.com/ashishdhillon/jev-guard">jev-guard</a> ·
   <a href="https://github.com/ashishdhillon/jevrag-workbench">jevrag-workbench</a> ·
   <a href="https://github.com/ashishdhillon/cloud-demos">cloud-demos</a> ·
-  <a href="https://github.com/ashishdhillon/trident-terminal">trident-terminal</a> ·
-  <a href="https://github.com/ashishdhillon/facultysync">facultysync</a>
+  <a href="https://github.com/ashishdhillon/trident-terminal">trident-terminal</a>
   <br/>
   <b>📦 On PyPI:</b> <code>pip install sdca-rag</code>
 </p>
@@ -34,7 +33,7 @@
 </div>
 
 <details>
-<summary><b>📂 View Complete Research, Cybersecurity & Full-Stack Repository Index (17 Projects)</b></summary>
+<summary><b>📂 View Complete Research, Cybersecurity & Full-Stack Repository Index (16 Projects)</b></summary>
 
 <br/>
 
@@ -53,10 +52,9 @@
 | 11 | [**ai-manifest**](https://github.com/ashishdhillon/ai-manifest) | Component inventory, AI SBOM and system-card generator for AI applications. | ⚖️ AI Governance |
 | 12 | [**cloud-demos**](https://github.com/ashishdhillon/cloud-demos) 🆕 | 15 hands-on cloud engineering labs and simulators (auto-scaling, object storage, IAM, serverless, edge) that run locally, each with a student lab guide. | 🎓 Teaching |
 | 13 | [**trident-terminal**](https://github.com/ashishdhillon/trident-terminal) 🆕 | Multi-domain intelligence dashboard fusing geopolitics, macroeconomics and cyber signals on a lean Rust core. [Live demo](https://trident-terminal-smoky.vercel.app) | 🛰️ Dashboards |
-| 14 | [**facultysync**](https://github.com/ashishdhillon/facultysync) 🆕 | "My Day": a local Mac app that turns WhatsApp notices and Gmail/Outlook mail into one deadline-sorted task list and daily plan. Read-only. | 🗓️ Productivity |
-| 15 | [**prompt-heist**](https://github.com/ashishdhillon/prompt-heist) | Browser game: talk five rule-based AI guards into leaking the password. [Play](https://ashishdhillon.github.io/prompt-heist/) | 🎮 Interactive |
-| 16 | [**qr-studio**](https://github.com/ashishdhillon/qr-studio) | Zero-dependency QR code studio with gradients, shapes and SVG/PNG export. [Try it](https://ashishdhillon.github.io/qr-studio/) | 🧰 Tools |
-| 17 | [**Night Owl School**](https://night-owl-labs.vercel.app/) | Flagship student platform: CS roadmaps, study notes, projects and a resume builder (Next.js, TypeScript, Tailwind CSS, Supabase). | 🚀 Full-Stack |
+| 14 | [**prompt-heist**](https://github.com/ashishdhillon/prompt-heist) | Browser game: talk five rule-based AI guards into leaking the password. [Play](https://ashishdhillon.github.io/prompt-heist/) | 🎮 Interactive |
+| 15 | [**qr-studio**](https://github.com/ashishdhillon/qr-studio) | Zero-dependency QR code studio with gradients, shapes and SVG/PNG export. [Try it](https://ashishdhillon.github.io/qr-studio/) | 🧰 Tools |
+| 16 | [**Night Owl School**](https://night-owl-labs.vercel.app/) | Flagship student platform: CS roadmaps, study notes, projects and a resume builder (Next.js, TypeScript, Tailwind CSS, Supabase). | 🚀 Full-Stack |
 
 </details>
 
