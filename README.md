@@ -32,6 +32,18 @@
 
 </div>
 
+### Privacy engineering and DPDP
+
+Engineering tools for teams preparing AI and web systems for India's DPDP Act, 2023 and DPDP Rules, 2025 (engineering aids, not legal advice):
+
+- [**consent-ledger**](https://github.com/ashishdhillon/consent-ledger) — Consent as a per-purpose state machine with a tamper-evident SHA-256 audit trail.
+- [**forget-me**](https://github.com/ashishdhillon/forget-me) — Multi-store erasure across vector databases, caches, and JSONL logs with a signed no-PII receipt.
+- [**breach-72**](https://github.com/ashishdhillon/breach-72) — DPDP Rule 7 breach response clock, milestone checklist, and plain-language draft notices.
+- [**dpdp-readiness-check**](https://github.com/ashishdhillon/dpdp-readiness-check) — 20-question offline readiness self-check with weighted scoring, top gaps, and next steps.
+- [**dpdp-rag-audit**](https://github.com/ashishdhillon/dpdp-rag-audit) — Privacy scanner for RAG knowledge bases under India's DPDP Act 2023 and GDPR.
+- [**bharatid**](https://github.com/ashishdhillon/bharatid) — Zero-dependency Indian identifier and PII detector (Aadhaar, PAN, GSTIN, IFSC, UPI).
+- [**guardkit**](https://github.com/ashishdhillon/guardkit) — Deterministic runtime guardrails for LLM applications.
+
 <details>
 <summary><b>📂 View Complete Research, Cybersecurity & Full-Stack Repository Index (16 Projects)</b></summary>
 
