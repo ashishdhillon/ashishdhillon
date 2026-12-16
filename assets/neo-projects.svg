@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="492" viewBox="0 0 1200 492" role="img" aria-label="Shipped Products and Labs: Night Owl School, guardkit, sdca-rag, trident-terminal">
+  <style>
+    .t { font-family: 'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    .m { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace; }
+  </style>
+  <rect width="1200" height="492" fill="#FFF9F0"/>
+
+  <!-- Section Heading -->
+  <path d="M350,36 L353,27 L356,36 L365,39 L356,42 L353,51 L350,42 L341,39 Z" fill="#FFE55C" stroke="#1A1A1A" stroke-width="1.8"/>
+  <text x="600" y="46" class="t" font-size="28" font-weight="900" fill="#1A1A1A" text-anchor="middle" letter-spacing="0.5">SHIPPED PRODUCTS &amp; LABS</text>
+  <path d="M847,36 L850,27 L853,36 L862,39 L853,42 L850,51 L847,42 L838,39 Z" fill="#FF6B6B" stroke="#1A1A1A" stroke-width="1.8"/>
+
+  <!-- Wide Spotlight Card: Night Owl School -->
+  <rect x="26" y="88" width="1154" height="96" rx="16" fill="#1A1A1A"/>
+  <rect x="20" y="82" width="1154" height="96" rx="16" fill="#FFD1D2" stroke="#1A1A1A" stroke-width="3"/>
+  <!-- Featured Lab Pill -->
+  <rect x="44" y="68" width="152" height="28" rx="14" fill="#FF6B6B" stroke="#1A1A1A" stroke-width="2.4"/>
+  <text x="120" y="87" class="t" font-size="12" font-weight="900" fill="#1A1A1A" text-anchor="middle" letter-spacing="0.6">★ FEATURED LAB</text>
+
+  <text x="46" y="128" class="t" font-size="22" font-weight="900" fill="#1A1A1A">🦉 NIGHT OWL SCHOOL — Full-Stack AI &amp; Cybersecurity Learning Platform</text>
+  <text x="46" y="156" class="t" font-size="14.5" font-weight="600" fill="#374151">CS Roadmaps · Study Notes · Interactive Labs · Resume Builder · Next.js, TypeScript &amp; Supabase</text>
+
+  <rect x="1014" y="114" width="136" height="40" rx="10" fill="#1A1A1A"/>
+  <rect x="1010" y="110" width="136" height="40" rx="10" fill="#FFE55C" stroke="#1A1A1A" stroke-width="2.5"/>
+  <text x="1078" y="135" class="t" font-size="14.5" font-weight="800" fill="#1A1A1A" text-anchor="middle">Visit Live ↗</text>
+
+  <!-- 3 Vertical Neo-Brutalist Cards -->
+  <!-- Card 1: guardkit (Mint) -->
+  <rect x="26" y="210" width="368" height="264" rx="16" fill="#1A1A1A"/>
+  <rect x="20" y="204" width="368" height="264" rx="16" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="3"/>
+  <path d="M20,220 Q20,204 36,204 L372,204 Q388,204 388,220 L388,264 L20,264 Z" fill="#4FD1C5" stroke="#1A1A1A" stroke-width="3"/>
+  <text x="40" y="242" class="t" font-size="22" font-weight="900" fill="#1A1A1A">guardkit</text>
+  <rect x="284" y="220" width="84" height="28" rx="14" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2"/>
+  <text x="326" y="239" class="t" font-size="12.5" font-weight="800" fill="#1A1A1A" text-anchor="middle">Python</text>
+  <text x="40" y="298" class="t" font-size="14.5" font-weight="600" fill="#1F2937">Offline, deterministic LLM guardrails in</text>
+  <text x="40" y="320" class="t" font-size="14.5" font-weight="600" fill="#1F2937">pure Python: PII/Indian IDs (Verhoeff),</text>
+  <text x="40" y="342" class="t" font-size="14.5" font-weight="600" fill="#1F2937">secrets, prompt injection &amp; MCP server.</text>
+  <rect x="40" y="366" width="108" height="26" rx="13" fill="#FFE55C" stroke="#1A1A1A" stroke-width="2"/>
+  <text x="94" y="384" class="m" font-size="11.5" font-weight="700" fill="#1A1A1A" text-anchor="middle">Zero-Deps</text>
+  <rect x="158" y="366" width="108" height="26" rx="13" fill="#FFD1D2" stroke="#1A1A1A" stroke-width="2"/>
+  <text x="212" y="384" class="m" font-size="11.5" font-weight="700" fill="#1A1A1A" text-anchor="middle">LLM Safety</text>
+  <rect x="43" y="414" width="322" height="36" rx="10" fill="#1A1A1A"/>
+  <rect x="40" y="410" width="322" height="36" rx="10" fill="#FFF9F0" stroke="#1A1A1A" stroke-width="2.5"/>
+  <text x="201" y="433" class="t" font-size="14" font-weight="800" fill="#1A1A1A" text-anchor="middle">Explore guardkit ↗</text>
+
+  <!-- Card 2: sdca-rag (Lavender) -->
+  <rect x="418" y="210" width="368" height="264" rx="16" fill="#1A1A1A"/>
+  <rect x="412" y="204" width="368" height="264" rx="16" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="3"/>
+  <path d="M412,220 Q412,204 428,204 L764,204 Q780,204 780,220 L780,264 L412,264 Z" fill="#A388EE" stroke="#1A1A1A" stroke-width="3"/>
+  <text x="432" y="242" class="t" font-size="22" font-weight="900" fill="#1A1A1A">sdca-rag</text>
+  <rect x="652" y="220" width="108" height="28" rx="14" fill="#FFE55C" stroke="#1A1A1A" stroke-width="2"/>
+  <text x="706" y="239" class="t" font-size="12.5" font-weight="800" fill="#1A1A1A" text-anchor="middle">📦 On PyPI</text>
+  <text x="432" y="298" class="t" font-size="14.5" font-weight="600" fill="#1F2937">Structure-Aware Document Chunking</text>
+  <text x="432" y="320" class="t" font-size="14.5" font-weight="600" fill="#1F2937">(SDCA/STAIR) for PDF-based RAG with</text>
+  <text x="432" y="342" class="t" font-size="14.5" font-weight="600" fill="#1F2937">LangChain &amp; LlamaIndex adapters.</text>
+  <rect x="432" y="366" width="166" height="26" rx="13" fill="#4FD1C5" stroke="#1A1A1A" stroke-width="2"/>
+  <text x="515" y="384" class="m" font-size="11.5" font-weight="700" fill="#1A1A1A" text-anchor="middle">pip install sdca-rag</text>
+  <rect x="608" y="366" width="84" height="26" rx="13" fill="#FFF9F0" stroke="#1A1A1A" stroke-width="2"/>
+  <text x="650" y="384" class="m" font-size="11.5" font-weight="700" fill="#1A1A1A" text-anchor="middle">RAG</text>
+  <rect x="435" y="414" width="322" height="36" rx="10" fill="#1A1A1A"/>
+  <rect x="432" y="410" width="322" height="36" rx="10" fill="#FFF9F0" stroke="#1A1A1A" stroke-width="2.5"/>
+  <text x="593" y="433" class="t" font-size="14" font-weight="800" fill="#1A1A1A" text-anchor="middle">Explore sdca-rag ↗</text>
+
+  <!-- Card 3: trident-terminal (Yellow) -->
+  <rect x="810" y="210" width="368" height="264" rx="16" fill="#1A1A1A"/>
+  <rect x="804" y="204" width="368" height="264" rx="16" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="3"/>
+  <path d="M804,220 Q804,204 820,204 L1156,204 Q1172,204 1172,220 L1172,264 L804,264 Z" fill="#FFE55C" stroke="#1A1A1A" stroke-width="3"/>
+  <text x="824" y="242" class="t" font-size="22" font-weight="900" fill="#1A1A1A">trident-terminal</text>
+  <rect x="1064" y="220" width="88" height="28" rx="14" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2"/>
+  <text x="1108" y="239" class="t" font-size="12.5" font-weight="800" fill="#1A1A1A" text-anchor="middle">Rust / TS</text>
+  <text x="824" y="298" class="t" font-size="14.5" font-weight="600" fill="#1F2937">Multi-domain intelligence dashboard</text>
+  <text x="824" y="320" class="t" font-size="14.5" font-weight="600" fill="#1F2937">fusing geopolitics, macroeconomics &amp;</text>
+  <text x="824" y="342" class="t" font-size="14.5" font-weight="600" fill="#1F2937">cyber signals on a lean Rust/Tauri core.</text>
+  <rect x="824" y="366" width="110" height="26" rx="13" fill="#FF6B6B" stroke="#1A1A1A" stroke-width="2"/>
+  <text x="879" y="384" class="m" font-size="11.5" font-weight="700" fill="#1A1A1A" text-anchor="middle">Live Demo</text>
+  <rect x="944" y="366" width="96" height="26" rx="13" fill="#4FD1C5" stroke="#1A1A1A" stroke-width="2"/>
+  <text x="992" y="384" class="m" font-size="11.5" font-weight="700" fill="#1A1A1A" text-anchor="middle">Telemetry</text>
+  <rect x="827" y="414" width="322" height="36" rx="10" fill="#1A1A1A"/>
+  <rect x="824" y="410" width="322" height="36" rx="10" fill="#FFF9F0" stroke="#1A1A1A" stroke-width="2.5"/>
+  <text x="985" y="433" class="t" font-size="14" font-weight="800" fill="#1A1A1A" text-anchor="middle">Explore trident-terminal ↗</text>
+</svg>

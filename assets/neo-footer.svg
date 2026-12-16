@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="126" viewBox="0 0 1200 126" role="img" aria-label="Let's build something secure. Contact Ashish Dhillon.">
+  <style>
+    .t { font-family: 'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    .m { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace; }
+  </style>
+  <rect width="1200" height="126" fill="#FFF9F0"/>
+  <rect x="26" y="16" width="1154" height="96" rx="16" fill="#1A1A1A"/>
+  <rect x="20" y="10" width="1154" height="96" rx="16" fill="#FFE55C" stroke="#1A1A1A" stroke-width="3"/>
+
+  <text x="48" y="54" class="t" font-size="26" font-weight="900" fill="#1A1A1A">Let's build something secure.</text>
+  <text x="48" y="86" class="m" font-size="12.5" font-weight="700" fill="#374151">Archive: README_OLD2.md · README_OLD.md   |   © 2026 ashishdhillon.dev</text>
+
+  <!-- Social Pills -->
+  <rect x="614" y="34" width="112" height="38" rx="10" fill="#1A1A1A"/>
+  <rect x="610" y="30" width="112" height="38" rx="10" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.5"/>
+  <text x="666" y="54" class="t" font-size="14" font-weight="800" fill="#1A1A1A" text-anchor="middle">GitHub</text>
+
+  <rect x="740" y="34" width="164" height="38" rx="10" fill="#1A1A1A"/>
+  <rect x="736" y="30" width="164" height="38" rx="10" fill="#FF6B6B" stroke="#1A1A1A" stroke-width="2.5"/>
+  <text x="818" y="54" class="t" font-size="14" font-weight="800" fill="#1A1A1A" text-anchor="middle">🦉 Night Owl</text>
+
+  <rect x="918" y="34" width="116" height="38" rx="10" fill="#1A1A1A"/>
+  <rect x="914" y="30" width="116" height="38" rx="10" fill="#4FD1C5" stroke="#1A1A1A" stroke-width="2.5"/>
+  <text x="972" y="54" class="t" font-size="14" font-weight="800" fill="#1A1A1A" text-anchor="middle">LinkedIn</text>
+
+  <rect x="1048" y="34" width="104" height="38" rx="10" fill="#1A1A1A"/>
+  <rect x="1044" y="30" width="104" height="38" rx="10" fill="#A388EE" stroke="#1A1A1A" stroke-width="2.5"/>
+  <text x="1096" y="54" class="t" font-size="14" font-weight="800" fill="#1A1A1A" text-anchor="middle">Email</text>
+</svg>
